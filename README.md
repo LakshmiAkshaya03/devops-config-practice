@@ -20,3 +20,5 @@ This repository contains sample DevOps configuration files.
 This project demonstrates how Docker, Jenkins,
 and Kubernetes configuration files can be managed
 using Git version control.
+
+Version 2: Updated DevOps project documentation.
