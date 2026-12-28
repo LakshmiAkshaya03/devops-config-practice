@@ -27,3 +27,4 @@ Kubernetes feature completed
 
 Version 2: Updated DevOps project documentation.Jenkins feature completed
 Version 2: Updated DevOps project documentation.Docker feature completed
+Version 2: Updated DevOps project documentation.Kubernetes feature completed
